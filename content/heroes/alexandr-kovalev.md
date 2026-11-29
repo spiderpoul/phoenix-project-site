@@ -16,7 +16,7 @@ socials:
 slug: alexandr-kovalev
 published: true
 custom_html: |
-  <section class="phx-section phx-intro" aria-labelledby="kovalev-about">
+  <section class="phx-section phx-intro" style="display:flow-root" aria-labelledby="kovalev-about">
     <p class="phx-kicker">Герой книги «Дебаг выгорания»</p>
     <h2 id="kovalev-about">Обо мне</h2>
     <div class="phx-copy">
@@ -30,18 +30,18 @@ custom_html: |
     </ol>
     <div class="phx-copy"><p>Работал в Яндексе, Positive Technologies и IVA Technologies.</p></div>
   </section>
-  <section class="phx-section" aria-labelledby="kovalev-community">
+  <section class="phx-section" style="clear:both" aria-labelledby="kovalev-community">
     <h2 id="kovalev-community">Менторство и выступления</h2>
-    <div class="phx-grid phx-metrics" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))">
-      <article class="phx-card phx-copy">
+    <div style="display:flex;flex-wrap:wrap;gap:1rem">
+      <article class="phx-card phx-copy" style="flex:1 1 15rem;min-width:0">
         <h3>Менторство и преподавание</h3>
         <p>Занимаюсь менторством IT-специалистов. Немного преподаю в Высшей школе экономики, готовил материалы для курсов Нетологии и ProductStar.</p>
       </article>
-      <article class="phx-card phx-copy">
+      <article class="phx-card phx-copy" style="flex:1 1 15rem;min-width:0">
         <h3>Профессиональное сообщество</h3>
         <p>Выступал на Moscow Python Meetup, PyCon Russia, Merge и ProIT Fest. Участвую в проведении мероприятий Moscow Python Pro.</p>
       </article>
-      <article class="phx-card phx-copy">
+      <article class="phx-card phx-copy" style="flex:1 1 15rem;min-width:0">
         <h3>Практика на сцене</h3>
         <p>Развиваю навыки публичных выступлений через практику: выступаю с докладами, задаю вопросы спикерам и включаюсь в обсуждения. Прошёл актёрско-речевую лабораторию и участвовал в спектакле LOVE.DOC.</p>
       </article>
@@ -56,7 +56,7 @@ custom_html: |
     </nav>
   </section>
   <section class="phx-section phx-flow" id="kovalev-podcast" aria-labelledby="kovalev-podcast-title">
-  <p class="phx-kicker">Подкаст «Debug карьеры» · 45 минут</p>
+  <p class="phx-kicker">Подкаст «Debug карьеры»</p>
   <h2 id="kovalev-podcast-title">Подкаст с Александром Ковалёвым</h2>
   <div class="phx-copy"><p>Как совмещать контроль и человечность — разговор Юлии Уваровой с Александром Ковалёвым.</p></div>
   <nav class="phx-links" aria-label="Выбор площадки для просмотра подкаста">
