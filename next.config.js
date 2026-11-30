@@ -1,6 +1,9 @@
+const { basePath, siteUrl } = require('./lib/site-config.cjs');
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  basePath: process.env.NEXT_PUBLIC_BASE_PATH || '',
+  basePath,
+  env: { NEXT_PUBLIC_BASE_PATH: basePath, NEXT_PUBLIC_SITE_URL: siteUrl },
   output: 'export',
   trailingSlash: true,
   images: {

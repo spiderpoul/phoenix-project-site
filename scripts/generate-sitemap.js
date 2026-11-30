@@ -5,10 +5,7 @@ const matter = require('gray-matter');
 const { loadEnvConfig } = require('@next/env');
 
 loadEnvConfig(process.cwd());
-const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || (
-  basePath ? 'https://julia-uvarova.ru' : 'https://phoenix-book.julia-uvarova.ru'
-);
+const { basePath, siteUrl } = require('../lib/site-config.cjs');
 const baseUrl = new URL(basePath || '/', siteUrl).href.replace(/\/$/, '');
 const heroesDir = path.join(process.cwd(), 'content', 'heroes');
 const publicDir = path.join(process.cwd(), 'public');
