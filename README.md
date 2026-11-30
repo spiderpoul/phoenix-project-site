@@ -32,26 +32,22 @@ npm run admin
 
 ### Быстрый старт
 
-1. Соберите статику:
+Скопируйте `.env.example` в `.env` и заполните параметры FTP.
+Для публикации по адресу `https://julia-uvarova.ru/phoenix-book/` задайте:
+
+```dotenv
+NEXT_PUBLIC_BASE_PATH=/phoenix-book
+NEXT_PUBLIC_SITE_URL=https://julia-uvarova.ru
+```
+
+`FTP_REMOTE_DIR` должен указывать на каталог `public_html/phoenix-book`
+относительно корня FTP-аккаунта. Если аккаунт уже ограничен этим каталогом, укажите `/`.
 
 ```bash
-npm run build
+npm run deploy
 ```
 
-2. Подготовьте `.env` с настройками FTP:
-
-```
-FTP_HOST=example.com
-FTP_USER=username
-FTP_PASSWORD=secret
-FTP_REMOTE_DIR=/path/on/server
-```
-
-3. Запустите деплой:
-
-```bash
-node scripts/deploy.js
-```
+Команда заново собирает сайт с текущими настройками и загружает содержимое `out/`.
 
 ### Инкрементальный деплой (по умолчанию)
 

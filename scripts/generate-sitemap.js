@@ -2,7 +2,9 @@ const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
 
-require('dotenv').config();
+const { loadEnvConfig } = require('@next/env');
+
+loadEnvConfig(process.cwd());
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || (
   basePath ? 'https://julia-uvarova.ru' : 'https://phoenix-book.julia-uvarova.ru'
