@@ -12,6 +12,6 @@ socials:
   - type: Личный сайт
     url: " https://chuyana.ru/"
 slug: andrey-chuyan
-published: true
+published: false
 ---
 «1+1=11: как DevOps-инженер победил выгорание с помощью семьи и AI»

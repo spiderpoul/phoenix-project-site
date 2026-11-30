@@ -50,9 +50,9 @@ export default function JoinPage() {
           </div>
           <div className="flex flex-col gap-4">
             <div className="card p-6">
-              <h2 className="text-lg font-semibold text-slate-900 dark:text-white">Хотите предзаказать книгу?</h2>
+              <h2 className="text-lg font-semibold text-slate-900 dark:text-white">Хотите узнать о выходе книги первыми?</h2>
               <p className="mt-3 text-sm text-slate-600 dark:text-slate-300">
-                Напишите нам в Telegram — расскажем о старте предзаказа, формате и цене, когда они будут объявлены.
+                Оформите предзаказ, и я напомню вам о книге, когда станет известна дата выхода. Я сообщу точную дату, когда она будет известна.
               </p>
               <a
                 href={join.cta.href}
