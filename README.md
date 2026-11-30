@@ -33,14 +33,14 @@ npm run admin
 ### Быстрый старт
 
 Скопируйте `.env.example` в `.env` и заполните параметры FTP.
-Для публикации по адресу `https://julia-uvarova.ru/phoenix-book/` задайте:
+Для публикации по адресу `https://julia-uvarova.ru/book-debug-vygoraniya/` задайте:
 
 ```dotenv
-NEXT_PUBLIC_BASE_PATH=/phoenix-book
+NEXT_PUBLIC_BASE_PATH=/book-debug-vygoraniya
 NEXT_PUBLIC_SITE_URL=https://julia-uvarova.ru
 ```
 
-`FTP_REMOTE_DIR` должен указывать на каталог `public_html/phoenix-book`
+`FTP_REMOTE_DIR` должен указывать на каталог `public_html/book-debug-vygoraniya`
 относительно корня FTP-аккаунта. Если аккаунт уже ограничен этим каталогом, укажите `/`.
 
 ```bash
