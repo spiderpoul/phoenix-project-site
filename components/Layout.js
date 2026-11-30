@@ -1,3 +1,4 @@
+import { sitePath } from '../lib/site-path';
 import Link from 'next/link';
 import { useState } from 'react';
 import ThemeToggle from './ThemeToggle';
@@ -25,7 +26,7 @@ export default function Layout({ children }) {
           <div className="flex items-center gap-3">
             <nav className="hidden items-center gap-4 text-sm text-slate-600 dark:text-slate-300 lg:flex">
               {navItems.map((item) => (
-                <a key={item.href} href={item.href} className="transition hover:text-ember-600">
+                <a key={item.href} href={sitePath(item.href)} className="transition hover:text-ember-600">
                   {item.label}
                 </a>
               ))}
@@ -56,7 +57,7 @@ export default function Layout({ children }) {
               {navItems.map((item) => (
                 <a
                   key={item.href}
-                  href={item.href}
+                  href={sitePath(item.href)}
                   className="rounded-lg px-3 py-2 transition hover:bg-ember-500/10 hover:text-ember-600"
                   onClick={() => setIsMenuOpen(false)}
                 >

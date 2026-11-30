@@ -1,3 +1,4 @@
+import { sitePath } from '../../lib/site-path';
 import Head from 'next/head';
 import Link from 'next/link';
 import HeroAvatar from '../../components/HeroAvatar';
@@ -34,7 +35,7 @@ export async function getStaticProps({ params }) {
 export default function HeroPage({ hero, otherHeroes }) {
   const ogTitle = `${hero.name} — ${hero.short_phrase}`;
   const ogDescription = hero.short_phrase;
-  const ogImage = '/images/og-cover.svg';
+  const ogImage = sitePath('/images/og-cover.svg');
   const tags = Array.isArray(hero.tags) ? hero.tags : [];
   const socials = Array.isArray(hero.socials) ? hero.socials : [];
 

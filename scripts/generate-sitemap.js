@@ -2,7 +2,12 @@ const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
 
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://example.com';
+require('dotenv').config();
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || (
+  basePath ? 'https://julia-uvarova.ru' : 'https://phoenix-book.julia-uvarova.ru'
+);
+const baseUrl = new URL(basePath || '/', siteUrl).href.replace(/\/$/, '');
 const heroesDir = path.join(process.cwd(), 'content', 'heroes');
 const publicDir = path.join(process.cwd(), 'public');
 

@@ -1,3 +1,4 @@
+import { sitePath } from '../lib/site-path';
 import { Html, Head, Main, NextScript } from 'next/document';
 
 const themeScript = `(() => {
@@ -12,7 +13,7 @@ export default function Document() {
     <Html lang="ru">
       <Head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-        <link rel="icon" href="/favicon.svg" />
+        <link rel="icon" href={sitePath("/favicon.svg")} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link

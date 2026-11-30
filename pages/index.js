@@ -1,3 +1,4 @@
+import { sitePath } from '../lib/site-path';
 import Head from 'next/head';
 import Layout from '../components/Layout';
 import PhoenixAnimation from '../components/PhoenixAnimation';
@@ -46,13 +47,13 @@ export default function Home({ heroes }) {
             <p className="text-base text-slate-600 dark:text-slate-300 sm:text-lg">{home.hero_subtitle}</p>
             <div className="flex flex-wrap gap-4">
               <a
-                href={home.hero_cta_primary.href}
+                href={sitePath(home.hero_cta_primary.href)}
                 className="rounded-full bg-ember-500 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-ember-600"
               >
                 {home.hero_cta_primary.text}
               </a>
               <a
-                href={home.hero_cta_secondary.href}
+                href={sitePath(home.hero_cta_secondary.href)}
                 className="rounded-full border border-slate-200/70 px-6 py-3 text-sm font-semibold text-slate-700 transition hover:border-ember-500/60 hover:text-ember-600 dark:border-slate-700/70 dark:text-slate-200"
               >
                 {home.hero_cta_secondary.text}
@@ -189,7 +190,7 @@ export default function Home({ heroes }) {
             <p className="mt-5 text-sm leading-relaxed text-slate-600 dark:text-slate-300"><strong className="text-slate-900 dark:text-white">Выступала на конференциях:</strong> {home.author.conferences.join(' · ')}</p>
           </div>
           <div className="mx-auto w-full max-w-sm overflow-hidden rounded-3xl border border-slate-200/70 shadow-xl shadow-slate-900/10 dark:border-slate-800">
-            <img src="/images/julia-uvarova-author.jpg" alt="Юлия Уварова на IT-конференции КаргоКульт" width="2333" height="3500" loading="lazy" className="aspect-[4/5] w-full object-cover object-top" />
+            <img src={sitePath("/images/julia-uvarova-author.jpg")} alt="Юлия Уварова на IT-конференции КаргоКульт" width="2333" height="3500" loading="lazy" className="aspect-[4/5] w-full object-cover object-top" />
           </div>
         </div>
       </section>
@@ -210,7 +211,7 @@ export default function Home({ heroes }) {
           </div>
           <div>
             <a
-              href={home.join_cta_button.href}
+              href={sitePath(home.join_cta_button.href)}
               className="inline-flex items-center justify-center rounded-full bg-ember-500 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-ember-600"
             >
               {home.join_cta_button.text}

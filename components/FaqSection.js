@@ -1,3 +1,4 @@
+import { sitePath } from '../lib/site-path';
 import { useId, useState } from 'react';
 
 const LIST_MARKER = /^[-•*]\s+/;
@@ -155,7 +156,7 @@ export default function FaqSection({ section }) {
         <div className="flex flex-wrap items-center gap-4">
           {cta.primaryLabel ? (
             <a
-              href={cta.primaryHref}
+              href={sitePath(cta.primaryHref)}
               className="inline-flex rounded-full bg-ember-500 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-ember-600"
             >
               {cta.primaryLabel}
@@ -163,7 +164,7 @@ export default function FaqSection({ section }) {
           ) : null}
           {cta.secondaryLabel ? (
             <a
-              href={cta.secondaryHref}
+              href={sitePath(cta.secondaryHref)}
               className="text-sm font-semibold text-ember-500 transition hover:text-ember-600"
             >
               {cta.secondaryLabel}

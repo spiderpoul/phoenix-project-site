@@ -1,3 +1,4 @@
+import { sitePath } from '../lib/site-path';
 import Image from 'next/image';
 
 function getInitials(name = '') {
@@ -20,7 +21,7 @@ export default function HeroAvatar({
   if (photo) {
     return (
       <Image
-        src={photo}
+        src={sitePath(photo)}
         alt={name}
         width={size}
         height={size}

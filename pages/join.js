@@ -1,3 +1,4 @@
+import { sitePath } from '../lib/site-path';
 import Head from 'next/head';
 import Layout from '../components/Layout';
 import FaqSection from '../components/FaqSection';
@@ -55,7 +56,7 @@ export default function JoinPage() {
                 Отправьте письмо о предзаказе. Я сообщу вам дату выхода, цену и формат книги, когда они будут известны.
               </p>
               <a
-                href={join.cta.href}
+                href={sitePath(join.cta.href)}
                 className="mt-5 inline-flex rounded-full bg-ember-500 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-ember-600"
               >
                 {join.cta.text}

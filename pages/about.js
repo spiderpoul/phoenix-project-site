@@ -1,3 +1,4 @@
+import { sitePath } from '../lib/site-path';
 import fs from 'fs';
 import path from 'path';
 import Head from 'next/head';
@@ -115,7 +116,7 @@ function ActionButton({ href, children, variant = 'primary' }) {
         ? 'border border-transparent text-slate-600 hover:text-ember-600 dark:text-slate-300'
         : 'bg-ember-500 text-white shadow-sm hover:bg-ember-600';
   return (
-    <a href={href} className={`${base} ${styles}`}>
+    <a href={sitePath(href)} className={`${base} ${styles}`}>
       {children}
     </a>
   );
